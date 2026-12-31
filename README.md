@@ -187,13 +187,6 @@ inside the app, so there is nothing else to install.
 
 ---
 
-## License
-
-iPAGet is released under **CC BY-NC-SA 4.0** — see [LICENSE](LICENSE). You may use, modify and share
-it for non-commercial purposes, provided you give attribution and keep derivative works under the
-same license. Commercial use is not permitted by this license.
-
----
 
 ## Acknowledgements
 
